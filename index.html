@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A-Ma Temple · Visitor Guide</title>
+<meta name="description" content="Official visitor guide for A-Ma Temple, Macau. Etiquette, history, and tips for a respectful visit." />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #faf9f7;
+    --surface: #ffffff;
+    --surface-2: #f3f1ee;
+    --border: rgba(0,0,0,0.07);
+    --text-primary: #1a1a1a;
+    --text-secondary: #555;
+    --text-tertiary: #888;
+    --accent: #c0392b;
+    --accent-soft: #fdf0ef;
+    --accent-2: #8b6343;
+    --green: #2d6a4f;
+    --green-soft: #edf6f1;
+    --shadow-sm: 0 1px 4px rgba(0,0,0,0.06), 0 2px 12px rgba(0,0,0,0.04);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --max: 760px;
+    --nav-h: 58px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text-primary);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: var(--nav-h);
+    background: rgba(250,249,247,0.88);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+
+  .nav-brand {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .nav-brand svg { flex-shrink: 0; }
+
+  .lang-switcher {
+    display: flex;
+    gap: 4px;
+    background: var(--surface-2);
+    padding: 3px;
+    border-radius: 8px;
+  }
+
+  .lang-btn {
+    font-family: var(--font);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    letter-spacing: 0.01em;
+  }
+
+  .lang-btn:hover { color: var(--text-primary); }
+
+  .lang-btn.active {
+    background: var(--surface);
+    color: var(--text-primary);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+
+  .lang-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* ── CONTAINER ── */
+  .container {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 72px 20px 64px;
+    text-align: center;
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 8vw, 56px);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+    color: var(--text-secondary);
+    max-width: 480px;
+    margin: 0 auto 36px;
+    line-height: 1.6;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 24px;
+    border-radius: 980px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+    letter-spacing: -0.01em;
+  }
+
+  .btn-primary:hover { background: #a93226; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(192,57,43,0.3); }
+  .btn-primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    color: var(--text-primary);
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 500;
+    padding: 14px 24px;
+    border-radius: 980px;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+    box-shadow: var(--shadow-sm);
+    letter-spacing: -0.01em;
+  }
+
+  .btn-secondary:hover { background: var(--surface-2); transform: translateY(-1px); }
+  .btn-secondary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  /* ── SECTION LABELS ── */
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: clamp(22px, 4vw, 28px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+  }
+
+  .section-desc {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 28px;
+  }
+
+  section { padding: 56px 0; }
+  section + section { border-top: 1px solid var(--border); }
+
+  /* ── QUICK FACTS ── */
+  .facts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  @media (min-width: 500px) { .facts-grid { grid-template-columns: repeat(4, 1fr); } }
+
+  .fact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s ease;
+  }
+
+  .fact-card:hover { box-shadow: var(--shadow-md); }
+
+  .fact-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--accent-soft);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    color: var(--accent);
+  }
+
+  .fact-value {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+  }
+
+  .fact-label {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  /* ── ETIQUETTE ── */
+  #etiquette { background: var(--accent-soft); border-radius: var(--radius); }
+
+  .etiquette-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .etiquette-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .etiquette-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--accent);
+  }
+
+  .etiquette-text strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+  }
+
+  .etiquette-text span {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  /* ── EXPLORE CARDS ── */
+  .explore-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 600px) { .explore-grid { grid-template-columns: repeat(3, 1fr); } }
+
+  .explore-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+
+  .explore-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+  .explore-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .explore-card-icon.history { background: #fef3e2; color: #d97706; }
+  .explore-card-icon.rituals { background: var(--accent-soft); color: var(--accent); }
+  .explore-card-icon.arch { background: #e8f4fd; color: #2980b9; }
+
+  .explore-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+    color: var(--text-primary);
+  }
+
+  .explore-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .explore-card li {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    line-height: 1.5;
+  }
+
+  .explore-card li::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+
+  /* ── SUSTAINABLE ── */
+  #sustainable { background: var(--green-soft); border-radius: var(--radius); }
+
+  .sustain-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sustain-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .sustain-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--green-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--green);
+  }
+
+  .sustain-item strong {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+  }
+
+  .sustain-item span {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  /* ── QUIZ ── */
+  .quiz-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .quiz-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .quiz-question {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    line-height: 1.45;
+  }
+
+  .quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .quiz-opt {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 11px 16px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border);
+    background: var(--bg);
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s ease;
+  }
+
+  .quiz-opt:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .quiz-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .quiz-opt.correct {
+    background: var(--green-soft);
+    border-color: var(--green);
+    color: var(--green);
+    font-weight: 600;
+  }
+
+  .quiz-opt.incorrect {
+    background: #fde8e8;
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: line-through;
+  }
+
+  .quiz-opt:disabled { cursor: default; }
+
+  .quiz-feedback {
+    margin-top: 10px;
+    font-size: 13.5px;
+    font-weight: 600;
+    display: none;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .quiz-feedback.show { display: flex; }
+  .quiz-feedback.correct { color: var(--green); }
+  .quiz-feedback.incorrect { color: var(--accent); }
+
+  /* ── SOURCES ── */
+  .sources-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .source-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    transition: background 0.15s ease;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .source-item:hover { background: var(--surface-2); }
+  .source-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .source-item svg { color: var(--text-tertiary); flex-shrink: 0; }
+
+  .source-item span { color: var(--text-secondary); font-size: 12px; display: block; }
+
+  /* ── FIXED LABEL ── */
+  .fixed-label {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--text-tertiary);
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(12px);
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    pointer-events: none;
+    z-index: 99;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-tertiary);
+    border-top: 1px solid var(--border);
+  }
+
+  /* ── DIVIDER ── */
+  .divider { height: 1px; background: var(--border); margin: 0; }
+
+  /* ── SECTION WRAP ── */
+  .section-header { margin-bottom: 28px; }
+
+  /* scroll offset for sticky nav */
+  [id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="banner">
+  <div class="nav-brand">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 2L12.5 7.5H18L13.5 11L15.5 17L10 13.5L4.5 17L6.5 11L2 7.5H7.5L10 2Z" fill="#c0392b" opacity="0.9"/>
+    </svg>
+    <span data-i18n="nav.brand">A-Ma Temple</span>
+  </div>
+  <div class="lang-switcher" role="group" aria-label="Language switcher">
+    <button class="lang-btn active" data-lang="en" onclick="setLang('en')" aria-pressed="true">EN</button>
+    <button class="lang-btn" data-lang="zh" onclick="setLang('zh')" aria-pressed="false">中文</button>
+    <button class="lang-btn" data-lang="pt" onclick="setLang('pt')" aria-pressed="false">PT</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="top">
+  <div class="hero">
+    <div class="hero-eyebrow" aria-label="Location">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><path d="M6 1C3.79 1 2 2.79 2 5c0 3 4 7 4 7s4-4 4-7c0-2.21-1.79-4-4-4z" fill-rule="evenodd"/></svg>
+      <span data-i18n="hero.eyebrow">Macau UNESCO Heritage</span>
+    </div>
+    <h1 data-i18n="hero.title">A-Ma Temple</h1>
+    <p class="hero-subtitle" data-i18n="hero.subtitle">Over 600 years of history at Macau's oldest and most beloved shrine. A place of quiet devotion — visit with care.</p>
+    <div class="hero-buttons">
+      <a class="btn-primary" href="#etiquette">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><line x1="8" y1="5.5" x2="8" y2="8.5"/><circle cx="8" cy="10.5" r="0.5" fill="currentColor"/></svg>
+        <span data-i18n="hero.btn1">Start here: Visitor Etiquette</span>
+      </a>
+      <a class="btn-secondary" href="#explore">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><polyline points="8,5 8,8 10,10"/></svg>
+        <span data-i18n="hero.btn2">Explore the Temple</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK FACTS -->
+<section id="facts">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="facts.label">Quick Facts</p>
+      <h2 class="section-title" data-i18n="facts.title">Before You Arrive</h2>
+      <p class="section-desc" data-i18n="facts.desc">Essential info for a smooth visit.</p>
+    </div>
+    <div class="facts-grid" role="list">
+      <div class="fact-card" role="listitem">
+        <div class="fact-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><polyline points="10,5 10,10 13,13"/></svg>
+        </div>
+        <div class="fact-value" data-i18n="facts.hours.value">7 AM – 6 PM</div>
+        <div class="fact-label" data-i18n="facts.hours.label">Daily Hours</div>
+      </div>
+      <div class="fact-card" role="listitem">
+        <div class="fact-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="14" height="12" rx="2"/><polyline points="7,5 7,3 13,3 13,5"/><line x1="7" y1="10" x2="13" y2="10"/><line x1="7" y1="13" x2="11" y2="13"/></svg>
+        </div>
+        <div class="fact-value" data-i18n="facts.entry.value">Free</div>
+        <div class="fact-label" data-i18n="facts.entry.label">Entry</div>
+      </div>
+      <div class="fact-card" role="listitem">
+        <div class="fact-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2L12.5 7.5H18L13.5 11L15.5 17L10 13.5L4.5 17L6.5 11L2 7.5H7.5L10 2Z"/></svg>
+        </div>
+        <div class="fact-value" data-i18n="facts.built.value">c. 1488</div>
+        <div class="fact-label" data-i18n="facts.built.label">Built</div>
+      </div>
+      <div class="fact-card" role="listitem">
+        <div class="fact-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 17c0-3.59 2.91-6.5 6.5-6.5s6.5 2.91 6.5 6.5"/></svg>
+        </div>
+        <div class="fact-value" data-i18n="facts.dress.value">Modest</div>
+        <div class="fact-label" data-i18n="facts.dress.label">Dress Code</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETIQUETTE -->
+<section id="etiquette">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="etiq.label">Visitor Etiquette</p>
+      <h2 class="section-title" data-i18n="etiq.title">Respect the Sacred Space</h2>
+      <p class="section-desc" data-i18n="etiq.desc">A-Ma Temple is an active place of worship. These four rules matter.</p>
+    </div>
+    <div class="etiquette-list" role="list">
+      <div class="etiquette-item" role="listitem">
+        <div class="etiquette-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><line x1="6" y1="10" x2="14" y2="10"/></svg>
+        </div>
+        <div class="etiquette-text">
+          <strong data-i18n="etiq.1.title">Speak Softly</strong>
+          <span data-i18n="etiq.1.desc">Keep voices low. Worshippers come here to pray in peace. Silence your phone.</span>
+        </div>
+      </div>
+      <div class="etiquette-item" role="listitem">
+        <div class="etiquette-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="12" height="16" rx="2"/><line x1="7" y1="8" x2="13" y2="8"/><line x1="7" y1="11" x2="13" y2="11"/></svg>
+        </div>
+        <div class="etiquette-text">
+          <strong data-i18n="etiq.2.title">Dress Modestly</strong>
+          <span data-i18n="etiq.2.desc">Cover shoulders and knees. Avoid revealing clothing out of respect for the temple community.</span>
+        </div>
+      </div>
+      <div class="etiquette-item" role="listitem">
+        <div class="etiquette-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h10v14H5z"/><line x1="8" y1="7" x2="12" y2="7"/><line x1="8" y1="10" x2="12" y2="10"/><line x1="8" y1="13" x2="10" y2="13"/></svg>
+        </div>
+        <div class="etiquette-text">
+          <strong data-i18n="etiq.3.title">Ask Before Photographing</strong>
+          <span data-i18n="etiq.3.desc">Never photograph worshippers without consent. Certain altars request no photography — honour these signs.</span>
+        </div>
+      </div>
+      <div class="etiquette-item" role="listitem">
+        <div class="etiquette-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2C6.69 2 4 4.69 4 8c0 5 6 10 6 10s6-5 6-10c0-3.31-2.69-6-6-6z"/><circle cx="10" cy="8" r="2"/></svg>
+        </div>
+        <div class="etiquette-text">
+          <strong data-i18n="etiq.4.title">Stay on Marked Paths</strong>
+          <span data-i18n="etiq.4.desc">Do not cross barriers or touch altars. The temple complex sits on hillside terrain — stay safe and respectful.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="explore.label">Explore</p>
+      <h2 class="section-title" data-i18n="explore.title">The Temple in Depth</h2>
+      <p class="section-desc" data-i18n="explore.desc">Three lenses to understand what you're walking through.</p>
+    </div>
+    <div class="explore-grid" role="list">
+      <div class="explore-card" role="listitem">
+        <div class="explore-card-icon history" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12,7 12,12 15,15"/></svg>
+        </div>
+        <h3 data-i18n="explore.history.title">History</h3>
+        <ul>
+          <li data-i18n="explore.history.1">Founded circa 1488, it predates Portuguese settlement in Macau by decades.</li>
+          <li data-i18n="explore.history.2">The name "Macau" likely derives from "A-Ma Gao" — Bay of A-Ma.</li>
+          <li data-i18n="explore.history.3">Listed as a UNESCO World Heritage site since 2005 as part of the Historic Centre of Macau.</li>
+        </ul>
+      </div>
+      <div class="explore-card" role="listitem">
+        <div class="explore-card-icon rituals" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L14.5 9H22L16 13.5L18 21L12 17L6 21L8 13.5L2 9H9.5L12 2Z"/></svg>
+        </div>
+        <h3 data-i18n="explore.rituals.title">Rituals</h3>
+        <ul>
+          <li data-i18n="explore.rituals.1">Devotees burn incense spirals as prayers — the scent carries wishes upward.</li>
+          <li data-i18n="explore.rituals.2">The sea goddess A-Ma (Mazu) is honoured; fishermen still visit to seek her blessing before voyages.</li>
+          <li data-i18n="explore.rituals.3">A-Ma Festival (lunar 3rd month, 23rd day) draws thousands of worshippers each year.</li>
+        </ul>
+      </div>
+      <div class="explore-card" role="listitem">
+        <div class="explore-card-icon arch" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="10" width="18" height="11"/><polyline points="3,10 12,3 21,10"/><line x1="9" y1="21" x2="9" y2="15"/><line x1="15" y1="21" x2="15" y2="15"/></svg>
+        </div>
+        <h3 data-i18n="explore.arch.title">Architecture</h3>
+        <ul>
+          <li data-i18n="explore.arch.1">Four distinct pavilions blend Buddhist, Taoist, and folk-religion styles across a rocky hillside.</li>
+          <li data-i18n="explore.arch.2">Decorative ceramic ridge-lines feature dragons and phoenixes — symbols of cosmic balance.</li>
+          <li data-i18n="explore.arch.3">A giant boulder near the entrance is carved with a red sailing junk — a legendary marker.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUSTAINABLE VISIT -->
+<section id="sustainable">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="sus.label">Sustainable Visit</p>
+      <h2 class="section-title" data-i18n="sus.title">Leave It Better Than You Found It</h2>
+      <p class="section-desc" data-i18n="sus.desc">Small choices protect this site for future generations.</p>
+    </div>
+    <div class="sustain-list" role="list">
+      <div class="sustain-item" role="listitem">
+        <div class="sustain-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 1C5.69 1 3 3.69 3 7c0 5 6 10 6 10s6-5 6-10c0-3.31-2.69-6-6-6z"/><circle cx="9" cy="7" r="2"/></svg>
+        </div>
+        <div>
+          <strong data-i18n="sus.1.title">Carry your rubbish out</strong>
+          <span data-i18n="sus.1.desc">Bins are limited. Take wrappers and cups with you — don't leave waste near offerings or altars.</span>
+        </div>
+      </div>
+      <div class="sustain-item" role="listitem">
+        <div class="sustain-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14s1-1 4-1 4 1 4 1"/><path d="M2 9c0-4 2-7 7-7s7 3 7 7"/><line x1="9" y1="2" x2="9" y2="6"/></svg>
+        </div>
+        <div>
+          <strong data-i18n="sus.2.title">Visit in the morning</strong>
+          <span data-i18n="sus.2.desc">Spread the load — early arrivals enjoy cooler air and fewer crowds, reducing congestion for worshippers.</span>
+        </div>
+      </div>
+      <div class="sustain-item" role="listitem">
+        <div class="sustain-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="9" r="7.5"/><path d="M6 9l2 2 4-4"/></svg>
+        </div>
+        <div>
+          <strong data-i18n="sus.3.title">Walk or take the bus</strong>
+          <span data-i18n="sus.3.desc">The temple is reachable on foot from the Inner Harbour. Bus routes 1, 2, 5, 7 stop nearby. Skip the taxi queue.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="quiz.label">Mini Quiz</p>
+      <h2 class="section-title" data-i18n="quiz.title">Test Your Knowledge</h2>
+      <p class="section-desc" data-i18n="quiz.desc">Three quick questions. No pressure — just curiosity.</p>
+    </div>
+    <div class="quiz-stack">
+      <!-- Q1 -->
+      <div class="quiz-card" id="q1">
+        <p class="quiz-question" data-i18n="quiz.q1.q">Approximately when was A-Ma Temple founded?</p>
+        <div class="quiz-options" role="group" aria-label="Quiz question 1 options">
+          <button class="quiz-opt" onclick="answer(this,'q1',false)" data-i18n="quiz.q1.a">1388</button>
+          <button class="quiz-opt" onclick="answer(this,'q1',true)" data-i18n="quiz.q1.b">1488</button>
+          <button class="quiz-opt" onclick="answer(this,'q1',false)" data-i18n="quiz.q1.c">1588</button>
+        </div>
+        <div class="quiz-feedback" id="q1-fb" role="alert" aria-live="polite">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" id="q1-icon"><path d="M8 14A6 6 0 108 2a6 6 0 000 12z"/><path d="M5 8l2 2 4-4"/></svg>
+          <span id="q1-msg"></span>
+        </div>
+      </div>
+      <!-- Q2 -->
+      <div class="quiz-card" id="q2">
+        <p class="quiz-question" data-i18n="quiz.q2.q">What is the likely origin of the name "Macau"?</p>
+        <div class="quiz-options" role="group" aria-label="Quiz question 2 options">
+          <button class="quiz-opt" onclick="answer(this,'q2',false)" data-i18n="quiz.q2.a">A Portuguese admiral's name</button>
+          <button class="quiz-opt" onclick="answer(this,'q2',false)" data-i18n="quiz.q2.b">A Cantonese word for "harbour"</button>
+          <button class="quiz-opt" onclick="answer(this,'q2',true)" data-i18n="quiz.q2.c">"A-Ma Gao" — Bay of A-Ma</button>
+        </div>
+        <div class="quiz-feedback" id="q2-fb" role="alert" aria-live="polite">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" id="q2-icon"><path d="M8 14A6 6 0 108 2a6 6 0 000 12z"/><path d="M5 8l2 2 4-4"/></svg>
+          <span id="q2-msg"></span>
+        </div>
+      </div>
+      <!-- Q3 -->
+      <div class="quiz-card" id="q3">
+        <p class="quiz-question" data-i18n="quiz.q3.q">Which deity does A-Ma Temple primarily honour?</p>
+        <div class="quiz-options" role="group" aria-label="Quiz question 3 options">
+          <button class="quiz-opt" onclick="answer(this,'q3',true)" data-i18n="quiz.q3.a">A-Ma (Mazu), goddess of the sea</button>
+          <button class="quiz-opt" onclick="answer(this,'q3',false)" data-i18n="quiz.q3.b">Guan Yu, god of war</button>
+          <button class="quiz-opt" onclick="answer(this,'q3',false)" data-i18n="quiz.q3.c">The Jade Emperor</button>
+        </div>
+        <div class="quiz-feedback" id="q3-fb" role="alert" aria-live="polite">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" id="q3-icon"><path d="M8 14A6 6 0 108 2a6 6 0 000 12z"/><path d="M5 8l2 2 4-4"/></svg>
+          <span id="q3-msg"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section id="sources">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-i18n="src.label">Sources</p>
+      <h2 class="section-title" data-i18n="src.title">Learn More</h2>
+      <p class="section-desc" data-i18n="src.desc">Authoritative references used to compile this guide.</p>
+    </div>
+    <div class="sources-list">
+      <a class="source-item" href="https://whc.unesco.org/en/list/1110" target="_blank" rel="noopener noreferrer" aria-label="UNESCO World Heritage — Historic Centre of Macau">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11.5a4.5 4.5 0 100-9 4.5 4.5 0 000 9z"/><line x1="11" y1="11" x2="14" y2="14"/></svg>
+        <div>
+          <div data-i18n="src.1.title">UNESCO World Heritage — Historic Centre of Macau</div>
+          <span>whc.unesco.org</span>
+        </div>
+      </a>
+      <a class="source-item" href="https://www.macaotourism.gov.mo/en/sightseeing/attraction/a-ma-temple" target="_blank" rel="noopener noreferrer" aria-label="Macao Government Tourism Office — A-Ma Temple">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11.5a4.5 4.5 0 100-9 4.5 4.5 0 000 9z"/><line x1="11" y1="11" x2="14" y2="14"/></svg>
+        <div>
+          <div data-i18n="src.2.title">Macao Government Tourism Office — A-Ma Temple</div>
+          <span>macaotourism.gov.mo</span>
+        </div>
+      </a>
+      <a class="source-item" href="https://www.iacm.gov.mo" target="_blank" rel="noopener noreferrer" aria-label="Instituto para os Assuntos Cívicos e Municipais">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11.5a4.5 4.5 0 100-9 4.5 4.5 0 000 9z"/><line x1="11" y1="11" x2="14" y2="14"/></svg>
+        <div>
+          <div data-i18n="src.3.title">Instituto para os Assuntos Cívicos e Municipais (IACM)</div>
+          <span>iacm.gov.mo</span>
+        </div>
+      </a>
+      <a class="source-item" href="https://www.macaoheritage.net" target="_blank" rel="noopener noreferrer" aria-label="Macau Heritage — Cultural Institute">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11.5a4.5 4.5 0 100-9 4.5 4.5 0 000 9z"/><line x1="11" y1="11" x2="14" y2="14"/></svg>
+        <div>
+          <div data-i18n="src.4.title">Macau Heritage — Instituto Cultural</div>
+          <span>macaoheritage.net</span>
+        </div>
+      </a>
+      <a class="source-item" href="https://en.wikipedia.org/wiki/A-Ma_Temple" target="_blank" rel="noopener noreferrer" aria-label="Wikipedia — A-Ma Temple">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 11.5a4.5 4.5 0 100-9 4.5 4.5 0 000 9z"/><line x1="11" y1="11" x2="14" y2="14"/></svg>
+        <div>
+          <div data-i18n="src.5.title">Wikipedia — A-Ma Temple (for general reference)</div>
+          <span>en.wikipedia.org</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p data-i18n="footer.text">This guide is produced for on-site visitor orientation. Please check official Macau tourism channels for the latest opening times.</p>
+</footer>
+
+<!-- FIXED LABEL -->
+<div class="fixed-label" aria-hidden="true">A-Ma Temple · Macau</div>
+
+<script>
+  // ── TRANSLATIONS ──
+  const t = {
+    en: {
+      "nav.brand": "A-Ma Temple",
+      "hero.eyebrow": "Macau UNESCO Heritage",
+      "hero.title": "A-Ma Temple",
+      "hero.subtitle": "Over 600 years of history at Macau's oldest and most beloved shrine. A place of quiet devotion — visit with care.",
+      "hero.btn1": "Start here: Visitor Etiquette",
+      "hero.btn2": "Explore the Temple",
+      "facts.label": "Quick Facts",
+      "facts.title": "Before You Arrive",
+      "facts.desc": "Essential info for a smooth visit.",
+      "facts.hours.value": "7 AM – 6 PM",
+      "facts.hours.label": "Daily Hours",
+      "facts.entry.value": "Free",
+      "facts.entry.label": "Entry",
+      "facts.built.value": "c. 1488",
+      "facts.built.label": "Founded",
+      "facts.dress.value": "Modest",
+      "facts.dress.label": "Dress Code",
+      "etiq.label": "Visitor Etiquette",
+      "etiq.title": "Respect the Sacred Space",
+      "etiq.desc": "A-Ma Temple is an active place of worship. These four rules matter.",
+      "etiq.1.title": "Speak Softly",
+      "etiq.1.desc": "Keep voices low. Worshippers come here to pray in peace. Silence your phone.",
+      "etiq.2.title": "Dress Modestly",
+      "etiq.2.desc": "Cover shoulders and knees. Avoid revealing clothing out of respect for the temple community.",
+      "etiq.3.title": "Ask Before Photographing",
+      "etiq.3.desc": "Never photograph worshippers without consent. Certain altars request no photography — honour these signs.",
+      "etiq.4.title": "Stay on Marked Paths",
+      "etiq.4.desc": "Do not cross barriers or touch altars. The temple complex sits on hillside terrain — stay safe and respectful.",
+      "explore.label": "Explore",
+      "explore.title": "The Temple in Depth",
+      "explore.desc": "Three lenses to understand what you're walking through.",
+      "explore.history.title": "History",
+      "explore.history.1": "Founded circa 1488, it predates Portuguese settlement in Macau by decades.",
+      "explore.history.2": "The name \"Macau\" likely derives from \"A-Ma Gao\" — Bay of A-Ma.",
+      "explore.history.3": "Listed as a UNESCO World Heritage site since 2005 as part of the Historic Centre of Macau.",
+      "explore.rituals.title": "Rituals",
+      "explore.rituals.1": "Devotees burn incense spirals as prayers — the scent carries wishes upward.",
+      "explore.rituals.2": "The sea goddess A-Ma (Mazu) is honoured; fishermen still visit to seek her blessing before voyages.",
+      "explore.rituals.3": "A-Ma Festival (lunar 3rd month, 23rd day) draws thousands of worshippers each year.",
+      "explore.arch.title": "Architecture",
+      "explore.arch.1": "Four distinct pavilions blend Buddhist, Taoist, and folk-religion styles across a rocky hillside.",
+      "explore.arch.2": "Decorative ceramic ridge-lines feature dragons and phoenixes — symbols of cosmic balance.",
+      "explore.arch.3": "A giant boulder near the entrance is carved with a red sailing junk — a legendary marker.",
+      "sus.label": "Sustainable Visit",
+      "sus.title": "Leave It Better Than You Found It",
+      "sus.desc": "Small choices protect this site for future generations.",
+      "sus.1.title": "Carry your rubbish out",
+      "sus.1.desc": "Bins are limited. Take wrappers and cups with you — don't leave waste near offerings or altars.",
+      "sus.2.title": "Visit in the morning",
+      "sus.2.desc": "Spread the load — early arrivals enjoy cooler air and fewer crowds, reducing congestion for worshippers.",
+      "sus.3.title": "Walk or take the bus",
+      "sus.3.desc": "The temple is reachable on foot from the Inner Harbour. Bus routes 1, 2, 5, 7 stop nearby. Skip the taxi queue.",
+      "quiz.label": "Mini Quiz",
+      "quiz.title": "Test Your Knowledge",
+      "quiz.desc": "Three quick questions. No pressure — just curiosity.",
+      "quiz.q1.q": "Approximately when was A-Ma Temple founded?",
+      "quiz.q1.a": "1388",
+      "quiz.q1.b": "1488",
+      "quiz.q1.c": "1588",
+      "quiz.q2.q": "What is the likely origin of the name \"Macau\"?",
+      "quiz.q2.a": "A Portuguese admiral's name",
+      "quiz.q2.b": "A Cantonese word for \"harbour\"",
+      "quiz.q2.c": "\"A-Ma Gao\" — Bay of A-Ma",
+      "quiz.q3.q": "Which deity does A-Ma Temple primarily honour?",
+      "quiz.q3.a": "A-Ma (Mazu), goddess of the sea",
+      "quiz.q3.b": "Guan Yu, god of war",
+      "quiz.q3.c": "The Jade Emperor",
+      "quiz.correct": "Nice! You learned something.",
+      "quiz.incorrect": "Not quite — the correct answer is highlighted.",
+      "src.label": "Sources",
+      "src.title": "Learn More",
+      "src.desc": "Authoritative references used to compile this guide.",
+      "src.1.title": "UNESCO World Heritage — Historic Centre of Macau",
+      "src.2.title": "Macao Government Tourism Office — A-Ma Temple",
+      "src.3.title": "Instituto para os Assuntos Cívicos e Municipais (IACM)",
+      "src.4.title": "Macau Heritage — Instituto Cultural",
+      "src.5.title": "Wikipedia — A-Ma Temple (for general reference)",
+      "footer.text": "This guide is produced for on-site visitor orientation. Please check official Macau tourism channels for the latest opening times."
+    },
+    zh: {
+      "nav.brand": "媽閣廟",
+      "hero.eyebrow": "澳門聯合國教科文組織遺產",
+      "hero.title": "媽閣廟",
+      "hero.subtitle": "澳門最古老、最受愛戴的廟宇，擁有逾600年歷史。這是一處靜謐的信仰空間，請懷敬意而來。",
+      "hero.btn1": "從這裡開始：參觀禮儀",
+      "hero.btn2": "探索廟宇",
+      "facts.label": "基本資訊",
+      "facts.title": "抵達前須知",
+      "facts.desc": "讓您的參觀更順暢的必要資訊。",
+      "facts.hours.value": "早7時–晚6時",
+      "facts.hours.label": "每日開放時間",
+      "facts.entry.value": "免費",
+      "facts.entry.label": "入場",
+      "facts.built.value": "約1488年",
+      "facts.built.label": "建廟時間",
+      "facts.dress.value": "端莊",
+      "facts.dress.label": "服裝要求",
+      "etiq.label": "參觀禮儀",
+      "etiq.title": "尊重神聖空間",
+      "etiq.desc": "媽閣廟是活躍的宗教場所，以下四點至關重要。",
+      "etiq.1.title": "輕聲細語",
+      "etiq.1.desc": "保持低聲交談，信眾在此祈禱，請關閉手機聲音。",
+      "etiq.2.title": "衣著端莊",
+      "etiq.2.desc": "請遮蓋肩膀和膝蓋，以尊重廟宇社群的方式著裝。",
+      "etiq.3.title": "拍照前請詢問",
+      "etiq.3.desc": "切勿在未經同意的情況下拍攝信眾。某些祭壇禁止拍照，請遵守相關標示。",
+      "etiq.4.title": "沿指定路徑行走",
+      "etiq.4.desc": "請勿越過欄杆或觸摸祭壇。廟宇建於山坡地形，請注意安全，保持敬意。",
+      "explore.label": "探索",
+      "explore.title": "深入認識廟宇",
+      "explore.desc": "從三個角度理解您正在參觀的地方。",
+      "explore.history.title": "歷史",
+      "explore.history.1": "建於約1488年，早於葡萄牙人定居澳門數十年。",
+      "explore.history.2": "「澳門」之名可能源自「阿媽閣」，即「媽閣灣」。",
+      "explore.history.3": "2005年作為澳門歷史城區的一部分，被列入聯合國教科文組織世界遺產名錄。",
+      "explore.rituals.title": "儀式",
+      "explore.rituals.1": "信眾燃點盤香祈禱，煙霧將心願帶向上天。",
+      "explore.rituals.2": "海神媽祖（媽閣）受到供奉，漁民至今仍在出海前來此祈求保佑。",
+      "explore.rituals.3": "每年農曆三月廿三日的媽閣誕，吸引數以千計的信眾前來參拜。",
+      "explore.arch.title": "建築",
+      "explore.arch.1": "四座各具特色的殿堂融合佛教、道教及民間信仰風格，分布於岩石山坡之上。",
+      "explore.arch.2": "裝飾性陶瓷屋脊以龍鳳為題，象徵宇宙的陰陽平衡。",
+      "explore.arch.3": "入口附近的巨型岩石上刻有紅色帆船，是一處充滿傳奇色彩的標誌。",
+      "sus.label": "可持續參觀",
+      "sus.title": "讓這裡因您而更美好",
+      "sus.desc": "小小的選擇，守護這片遺址留給後代。",
+      "sus.1.title": "自帶垃圾離開",
+      "sus.1.desc": "垃圾桶有限，請隨身帶走包裝紙和杯子，勿在供品或祭壇附近遺下垃圾。",
+      "sus.2.title": "選擇早上參觀",
+      "sus.2.desc": "分散人流——早到的訪客可享受涼爽空氣和較少人群，也減少對信眾的干擾。",
+      "sus.3.title": "步行或乘巴士前往",
+      "sus.3.desc": "從內港步行可抵達廟宇。1、2、5、7號巴士在附近設有站點，無需排隊等的士。",
+      "quiz.label": "小測驗",
+      "quiz.title": "測試您的認識",
+      "quiz.desc": "三條簡單問題，輕鬆作答。",
+      "quiz.q1.q": "媽閣廟大約建於何時？",
+      "quiz.q1.a": "1388年",
+      "quiz.q1.b": "1488年",
+      "quiz.q1.c": "1588年",
+      "quiz.q2.q": "「澳門」這個名稱最可能源自什麼？",
+      "quiz.q2.a": "一位葡萄牙海軍將領的名字",
+      "quiz.q2.b": "粵語「海港」一詞",
+      "quiz.q2.c": "「阿媽閣」——媽閣灣",
+      "quiz.q3.q": "媽閣廟主要供奉哪位神明？",
+      "quiz.q3.a": "媽祖（媽閣），海神",
+      "quiz.q3.b": "關羽，武神",
+      "quiz.q3.c": "玉皇大帝",
+      "quiz.correct": "答對了！您學到了新知識。",
+      "quiz.incorrect": "答錯了——正確答案已標示出來。",
+      "src.label": "資料來源",
+      "src.title": "了解更多",
+      "src.desc": "本指南所參考的權威資料。",
+      "src.1.title": "聯合國教科文組織世界遺產——澳門歷史城區",
+      "src.2.title": "澳門旅遊局——媽閣廟",
+      "src.3.title": "民政總署（IACM）",
+      "src.4.title": "澳門文化遺產——文化局",
+      "src.5.title": "維基百科——媽閣廟（一般參考）",
+      "footer.text": "本指南為現場訪客導覽而製作。最新開放時間請參閱澳門官方旅遊渠道。"
+    },
+    pt: {
+      "nav.brand": "Templo A-Ma",
+      "hero.eyebrow": "Património UNESCO de Macau",
+      "hero.title": "Templo A-Ma",
+      "hero.subtitle": "Mais de 600 anos de história no santuário mais antigo e querido de Macau. Um lugar de devoção tranquila — visite com respeito.",
+      "hero.btn1": "Comece aqui: Etiqueta do Visitante",
+      "hero.btn2": "Explorar o Templo",
+      "facts.label": "Factos Rápidos",
+      "facts.title": "Antes de Chegar",
+      "facts.desc": "Informação essencial para uma visita tranquila.",
+      "facts.hours.value": "7h – 18h",
+      "facts.hours.label": "Horário Diário",
+      "facts.entry.value": "Gratuito",
+      "facts.entry.label": "Entrada",
+      "facts.built.value": "c. 1488",
+      "facts.built.label": "Fundação",
+      "facts.dress.value": "Modesto",
+      "facts.dress.label": "Código de Vestuário",
+      "etiq.label": "Etiqueta do Visitante",
+      "etiq.title": "Respeite o Espaço Sagrado",
+      "etiq.desc": "O Templo A-Ma é um local de culto activo. Estas quatro regras são importantes.",
+      "etiq.1.title": "Fale Baixinho",
+      "etiq.1.desc": "Mantenha a voz baixa. Os fiéis vêm aqui rezar em paz. Silencie o telemóvel.",
+      "etiq.2.title": "Vista-se com Modéstia",
+      "etiq.2.desc": "Cubra os ombros e os joelhos. Evite roupa reveladora por respeito à comunidade do templo.",
+      "etiq.3.title": "Peça Autorização para Fotografar",
+      "etiq.3.desc": "Nunca fotografe os fiéis sem consentimento. Alguns altares proíbem fotografias — respeite essas indicações.",
+      "etiq.4.title": "Siga os Caminhos Marcados",
+      "etiq.4.desc": "Não ultrapasse barreiras nem toque nos altares. O complexo situa-se numa encosta — mantenha-se seguro e respeitoso.",
+      "explore.label": "Explorar",
+      "explore.title": "O Templo em Profundidade",
+      "explore.desc": "Três perspectivas para compreender o que está a visitar.",
+      "explore.history.title": "História",
+      "explore.history.1": "Fundado cerca de 1488, antecede a presença portuguesa em Macau por várias décadas.",
+      "explore.history.2": "O nome \"Macau\" deriva provavelmente de \"A-Ma Gao\" — Baía de A-Ma.",
+      "explore.history.3": "Classificado como Património Mundial da UNESCO desde 2005, integrado no Centro Histórico de Macau.",
+      "explore.rituals.title": "Rituais",
+      "explore.rituals.1": "Os devotos queimam espirais de incenso como orações — o fumo leva os desejos ao alto.",
+      "explore.rituals.2": "A deusa do mar A-Ma (Mazu) é venerada; pescadores ainda visitam o templo para pedir a sua bênção antes de partirem.",
+      "explore.rituals.3": "O Festival de A-Ma (23.º dia do 3.º mês lunar) atrai milhares de fiéis todos os anos.",
+      "explore.arch.title": "Arquitectura",
+      "explore.arch.1": "Quatro pavilhões distintos fundem estilos budistas, taoístas e de religião popular numa encosta rochosa.",
+      "explore.arch.2": "As cumeeiras de cerâmica decorativas apresentam dragões e fénixes — símbolos do equilíbrio cósmico.",
+      "explore.arch.3": "Um enorme rochedo perto da entrada está gravado com um junco vermelho — um marco lendário.",
+      "sus.label": "Visita Sustentável",
+      "sus.title": "Deixe-o Melhor do que Encontrou",
+      "sus.desc": "Pequenas escolhas protegem este local para as gerações futuras.",
+      "sus.1.title": "Leve o seu lixo consigo",
+      "sus.1.desc": "Os caixotes são limitados. Leve embalagens e copos — não deixe resíduos perto de oferendas ou altares.",
+      "sus.2.title": "Visite de manhã",
+      "sus.2.desc": "Distribua a afluência — quem chega cedo tem ar mais fresco e menos multidões, reduzindo o congestionamento para os fiéis.",
+      "sus.3.title": "Vá a pé ou de autocarro",
+      "sus.3.desc": "O templo é acessível a pé a partir do Porto Interior. As linhas 1, 2, 5, 7 param nas proximidades. Evite a fila de táxis.",
+      "quiz.label": "Mini Quiz",
+      "quiz.title": "Teste os Seus Conhecimentos",
+      "quiz.desc": "Três perguntas rápidas. Sem pressão — apenas curiosidade.",
+      "quiz.q1.q": "Aproximadamente quando foi fundado o Templo A-Ma?",
+      "quiz.q1.a": "1388",
+      "quiz.q1.b": "1488",
+      "quiz.q1.c": "1588",
+      "quiz.q2.q": "Qual é a provável origem do nome \"Macau\"?",
+      "quiz.q2.a": "O nome de um almirante português",
+      "quiz.q2.b": "Uma palavra cantonesa para \"porto\"",
+      "quiz.q2.c": "\"A-Ma Gao\" — Baía de A-Ma",
+      "quiz.q3.q": "Qual é a divindade principal venerada no Templo A-Ma?",
+      "quiz.q3.a": "A-Ma (Mazu), deusa do mar",
+      "quiz.q3.b": "Guan Yu, deus da guerra",
+      "quiz.q3.c": "O Imperador de Jade",
+      "quiz.correct": "Muito bem! Aprendeu algo novo.",
+      "quiz.incorrect": "Não foi desta vez — a resposta correcta está destacada.",
+      "src.label": "Fontes",
+      "src.title": "Saiba Mais",
+      "src.desc": "Referências autoritativas utilizadas neste guia.",
+      "src.1.title": "UNESCO Património Mundial — Centro Histórico de Macau",
+      "src.2.title": "Direcção dos Serviços de Turismo de Macau — Templo A-Ma",
+      "src.3.title": "Instituto para os Assuntos Cívicos e Municipais (IACM)",
+      "src.4.title": "Património de Macau — Instituto Cultural",
+      "src.5.title": "Wikipédia — Templo A-Ma (referência geral)",
+      "footer.text": "Este guia destina-se à orientação de visitantes no local. Consulte os canais oficiais de turismo de Macau para os horários de abertura mais actualizados."
+    }
+  };
+
+  let currentLang = 'en';
+
+  function setLang(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang === 'pt' ? 'pt' : 'en';
+
+    // update all i18n elements
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (t[lang] && t[lang][key]) el.textContent = t[lang][key];
+    });
+
+    // update lang buttons
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      const active = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active.toString());
+    });
+
+    // re-render quiz feedback if already answered
+    document.querySelectorAll('.quiz-feedback.show').forEach(fb => {
+      const isCorrect = fb.classList.contains('correct');
+      const msgEl = fb.querySelector('span');
+      if (msgEl) msgEl.textContent = isCorrect ? t[lang]['quiz.correct'] : t[lang]['quiz.incorrect'];
+    });
+  }
+
+  // ── QUIZ LOGIC ──
+  function answer(btn, qid, isCorrect) {
+    const card = document.getElementById(qid);
+    const opts = card.querySelectorAll('.quiz-opt');
+    const fb = document.getElementById(qid + '-fb');
+    const msg = document.getElementById(qid + '-msg');
+    const icon = document.getElementById(qid + '-icon');
+
+    opts.forEach(o => {
+      o.disabled = true;
+      if (o === btn) {
+        o.classList.add(isCorrect ? 'correct' : 'incorrect');
+      } else if (!isCorrect && o.getAttribute('onclick').includes('true')) {
+        o.classList.add('correct'); // reveal correct
+      }
+    });
+
+    fb.classList.add('show');
+    if (isCorrect) {
+      fb.classList.add('correct');
+      msg.textContent = t[currentLang]['quiz.correct'];
+      icon.innerHTML = '<path d="M8 14A6 6 0 108 2a6 6 0 000 12z"/><path d="M5 8l2 2 4-4"/>';
+    } else {
+      fb.classList.add('incorrect');
+      msg.textContent = t[currentLang]['quiz.incorrect'];
+      icon.innerHTML = '<path d="M8 14A6 6 0 108 2a6 6 0 000 12z"/><line x1="5.5" y1="5.5" x2="10.5" y2="10.5"/><line x1="10.5" y1="5.5" x2="5.5" y2="10.5"/>';
+    }
+  }
+</script>
+</body>
+</html>
